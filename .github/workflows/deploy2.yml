@@ -24,7 +24,6 @@ jobs:
         run: |
           python3 -m zipfile -e source.zip .
           ls -la
-          test -d ai-vision-lab
 
       - uses: pnpm/action-setup@v4
         with:
