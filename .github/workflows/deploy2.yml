@@ -33,7 +33,7 @@ jobs:
         with:
           node-version: 22
 
-      - run: pnpm install --frozen-lockfile
+      - run: pnpm install --frozen-lockfile --ignore-scripts
         working-directory: ai-vision-lab
 
       - run: pnpm test
