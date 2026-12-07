@@ -29,11 +29,9 @@ jobs:
         with:
           version: 11
 
-      - uses: actions/setup-node@v4
+           - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: pnpm
-          cache-dependency-path: ai-vision-lab/pnpm-lock.yaml
 
       - run: pnpm install --frozen-lockfile
         working-directory: ai-vision-lab
