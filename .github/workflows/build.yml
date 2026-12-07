@@ -29,7 +29,7 @@ jobs:
 
       - name: Unpack source
         run: |
-          unzip -q source.zip -d _unpack
+          python3 -m zipfile -e source.zip _unpack
           cp -a _unpack/ai-vision-lab/. .
           rm -rf _unpack source.zip
 
